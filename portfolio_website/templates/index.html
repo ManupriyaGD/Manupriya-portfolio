@@ -1,0 +1,403 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Manupriya G D</h1>
+        <h2>Full-Stack Developer | Problem Solver</h2>
+        <p>BCA graduate with expertise in Java, Python, and modern web technologies. Passionate about building innovative solutions that make a difference. Ready to contribute fresh perspectives and technical skills to your development team.</p>
+        <div class="tech-stack-line">
+            <span class="tech-highlight">Java • Python • JavaScript • HTML/CSS • SQL • AI/ML</span>
+        </div>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="about-content">
+    <div class="container">
+        <h1 class="section-title">About Me</h1>
+        <div class="about-profile">
+            <div class="profile-image-wrapper">
+                <div class="profile-image-border">
+                    <img src="{{ url_for('static', filename='images/manu1.jpg') }}" alt="Manupriya G D" class="profile-image">
+                </div>
+            </div>
+        </div>
+        <div class="about-grid">
+            <div class="about-text">
+                <h2>Career Objective</h2>
+                <p>Enthusiastic and detail-oriented BCA graduate skilled in programming and web technologies. Seeking an entry-level role to apply technical skills, work on real-time projects, and grow in a dynamic organization.</p>
+                
+                <h2>Personal Information</h2>
+                <div class="info-list">
+                    <div class="info-item">
+                        <strong>Name:</strong> Manupriya G D
+                    </div>
+                    <div class="info-item">
+                        <strong>Location:</strong> Gubbi, Tumakuru
+                    </div>
+                    <div class="info-item">
+                        <strong>Email:</strong> manupriyagd@gmail.com
+                    </div>
+                    <div class="info-item">
+                        <strong>Phone:</strong> +91 6360715442
+                    </div>
+                    <div class="info-item">
+                        <strong>Languages:</strong> English, Kannada
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-highlights">
+                <h2>Key Strengths</h2>
+                <div class="strengths-list">
+                    <div class="strength-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Strong programming fundamentals</span>
+                    </div>
+                    <div class="strength-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Detail-oriented approach</span>
+                    </div>
+                    <div class="strength-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Quick learner</span>
+                    </div>
+                    <div class="strength-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Team collaboration</span>
+                    </div>
+                    <div class="strength-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Problem-solving skills</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="education" class="education-content">
+    <div class="container">
+        <h1 class="section-title">Education</h1>
+        <div class="education-timeline">
+            <div class="education-item">
+                <div class="education-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="education-details">
+                    <h3>Bachelor of Computer Application</h3>
+                    <p class="education-institution">Vidyavahini First Grade College</p>
+                    <p class="education-location">Tumakuru, Karnataka</p>
+                    <p class="education-duration">2021 – 2024</p>
+                    <p class="education-grade">CGPA: 7.92</p>
+                </div>
+            </div>
+            
+            <div class="education-item">
+                <div class="education-icon">
+                    <i class="fas fa-school"></i>
+                </div>
+                <div class="education-details">
+                    <h3>Class 12 (PCMB)</h3>
+                    <p class="education-institution">Shubodaya PU College</p>
+                    <p class="education-location">Gubbi, Tumakuru</p>
+                    <p class="education-duration">2020 – 2021</p>
+                    <p class="education-grade">Percentage: 72.83%</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="skills-content">
+    <div class="container">
+        <h1 class="section-title">My Skills</h1>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h2>Programming Languages</h2>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <i class="fab fa-java"></i>
+                        <span>Core Java</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-python"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-code"></i>
+                        <span>C Programming</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h2>Web Technologies</h2>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <i class="fab fa-html5"></i>
+                        <span>HTML</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-css3-alt"></i>
+                        <span>CSS</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-js"></i>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h2>Database & Concepts</h2>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <i class="fas fa-database"></i>
+                        <span>Basic SQL</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-sitemap"></i>
+                        <span>OOP Concepts</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-project-diagram"></i>
+                        <span>Data Structures</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h2>Tools & Software</h2>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <i class="fab fa-microsoft"></i>
+                        <span>MS Office</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-git-alt"></i>
+                        <span>Version Control</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-terminal"></i>
+                        <span>Command Line</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="projects-content">
+    <div class="container">
+        <h1 class="section-title">My Projects</h1>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="fas fa-recycle"></i>
+                    <h3>Smart Waste Management System using AI</h3>
+                </div>
+                <div class="project-body">
+                    <p>An AI-powered waste management solution that uses machine learning to classify waste types, optimize collection routes, and promote sustainable waste disposal practices.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">AI/ML</span>
+                        <span class="tech-tag">TensorFlow</span>
+                    </div>
+                    <div class="project-features">
+                        <ul>
+                            <li>AI-based waste classification</li>
+                            <li>Smart route optimization</li>
+                            <li>Real-time monitoring system</li>
+                            <li>Sustainability analytics</li>
+                        </ul>
+                    </div>
+                    <a href="https://github.com/ManupriyaGD/Smart-Waste-Management-System-using-AI" target="_blank" class="btn btn-primary" style="margin-top: 1rem; display: inline-block;"><i class="fab fa-github"></i> View on GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Course Display using C</h3>
+                </div>
+                <div class="project-body">
+                    <p>A console-based application built in C programming that displays and manages course information with structured data handling and efficient memory management.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">C Programming</span>
+                    </div>
+                    <div class="project-features">
+                        <ul>
+                            <li>Course information display</li>
+                            <li>Structured data management</li>
+                            <li>Efficient data handling</li>
+                            <li>Console-based interface</li>
+                        </ul>
+                    </div>
+                    <a href="https://github.com/ManupriyaGD/Course-Display-using-C" target="_blank" class="btn btn-primary" style="margin-top: 1rem; display: inline-block;"><i class="fab fa-github"></i> View on GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Student Result Dashboard</h3>
+                </div>
+                <div class="project-body">
+                    <p>An interactive web-based dashboard for visualizing and analyzing student academic performance with real-time data representation and comprehensive result tracking.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                    <div class="project-features">
+                        <ul>
+                            <li>Interactive result visualization</li>
+                            <li>Performance analytics</li>
+                            <li>Responsive dashboard design</li>
+                            <li>Real-time data display</li>
+                        </ul>
+                    </div>
+                    <a href="https://github.com/ManupriyaGD/Student-Result-Dashboard" target="_blank" class="btn btn-primary" style="margin-top: 1rem; display: inline-block;"><i class="fab fa-github"></i> View on GitHub</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="certifications" class="certifications-content">
+    <div class="container">
+        <h1 class="section-title">Certifications & Training</h1>
+        <div class="cert-grid">
+            <div class="cert-card-clickable" onclick="openCertModal('{{ url_for('static', filename='images/AI kshetra certificate.jpg') }}')">
+                <div class="cert-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <div class="cert-info">
+                    <h3>AI Kshetra Workshop</h3>
+                    <p class="cert-provider">V Tech Solutions</p>
+                    <p class="cert-description">Successfully completed workshop on AI and machine learning fundamentals</p>
+                    <p class="view-cert"><i class="fas fa-eye"></i> Click to view certificate</p>
+                </div>
+            </div>
+
+            <div class="cert-card-clickable" onclick="openCertModal('{{ url_for('static', filename='images/dell certificate3.jpg') }}')">
+                <div class="cert-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <div class="cert-info">
+                    <h3>Women & AI Program</h3>
+                    <p class="cert-provider">Dell Technologies & Learning Links Foundation</p>
+                    <p class="cert-description">Completed 20-hour training on Artificial Intelligence and Employability skills</p>
+                    <p class="view-cert"><i class="fas fa-eye"></i> Click to view certificate</p>
+                </div>
+            </div>
+
+            <div class="cert-card-clickable" onclick="openCertModal('{{ url_for('static', filename='images/scaler.jpeg') }}')">
+                <div class="cert-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <div class="cert-info">
+                    <h3>Scaler Certification</h3>
+                    <p class="cert-provider">Scaler</p>
+                    <p class="cert-description">Professional certification in software development and programming</p>
+                    <p class="view-cert"><i class="fas fa-eye"></i> Click to view certificate</p>
+                </div>
+            </div>
+
+            <div class="cert-card-clickable" onclick="openCertModal('{{ url_for('static', filename='images/simplilearn.jpeg') }}')">
+                <div class="cert-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <div class="cert-info">
+                    <h3>Simplilearn Certification</h3>
+                    <p class="cert-provider">Simplilearn</p>
+                    <p class="cert-description">Completed professional training and certification program</p>
+                    <p class="view-cert"><i class="fas fa-eye"></i> Click to view certificate</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Certificate Modal -->
+<div id="certModal" class="cert-modal" onclick="closeCertModal()">
+    <span class="cert-modal-close">&times;</span>
+    <img class="cert-modal-content" id="certModalImg">
+</div>
+
+<section id="contact" class="contact-content">
+    <div class="container">
+        <h1 class="section-title">Get In Touch</h1>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2>Contact Information</h2>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h3>Email</h3>
+                        <p>manupriyagd@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h3>Phone</h3>
+                        <p>+91 6360715442</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Gubbi, Tumakuru</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-linkedin"></i>
+                    <div>
+                        <h3>LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/manupriya-g-d" target="_blank">Connect with me</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <div>
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/ManupriyaGD" target="_blank">View my projects</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2>Send Message</h2>
+                <form action="https://formsubmit.co/manupriyagd@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="New Portfolio Contact Message">
+                    <input type="hidden" name="_captcha" value="false">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
