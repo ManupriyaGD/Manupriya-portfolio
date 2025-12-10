@@ -11,6 +11,7 @@
         </div>
         <div class="hero-buttons">
             <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="{{ url_for('static', filename='images/Manupriya.Resume.pdf') }}" target="_blank" class="btn btn-secondary"><i class="fas fa-file-pdf"></i> View Resume</a>
             <a href="#contact" class="btn btn-secondary">Let's Connect</a>
         </div>
     </div>
@@ -369,6 +370,17 @@
                     <div>
                         <h3>GitHub</h3>
                         <a href="https://github.com/ManupriyaGD" target="_blank">View my projects</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-file-pdf"></i>
+                    <div>
+                        <h3>Resume</h3>
+                        <div class="resume-actions">
+                            <a href="{{ url_for('static', filename='images/Manupriya.Resume.pdf') }}" target="_blank" class="resume-link">View Resume</a>
+                            <span class="resume-separator">|</span>
+                            <a href="{{ url_for('static', filename='images/Manupriya.Resume.pdf') }}" download="Manupriya_GD_Resume.pdf" class="resume-link">Download PDF</a>
+                        </div>
                     </div>
                 </div>
             </div>
